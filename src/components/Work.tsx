@@ -8,7 +8,7 @@ const Work = () => (
       {projects.map((p, i) => (
         <article key={p.title} className="plate">
           <figure>
-            <div className="frame"><img src={p.image.src} alt={p.image.alt} loading="lazy" /></div>
+            <div className="frame"><a href={p.links[0]?.href} target="_blank" rel="noopener noreferrer"><img src={p.image.src} alt={p.image.alt} loading="lazy" /></a></div>
             <figcaption className="mono"><span><b>Fig. 3.{i + 1}</b> {p.image.caption}</span><span>{p.image.note}</span></figcaption>
           </figure>
           <div>
